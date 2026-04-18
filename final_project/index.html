@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!--
+    Name:        John Valdespino
+    Date:        04/17/2026
+    Course:      COP 3835 - Final Project
+    Description: Home page for the ArtWorlds educational website. Introduces the
+                 site with a hero banner, three feature cards (Visual Arts, Music
+                 & Dance, Architecture), a list of latest articles, and a
+                 featured cultural video.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ArtWorlds - A comprehensive educational website exploring global arts, culture, history, and creative expression.">
+    <meta name="author" content="John Valdespino">
+    <title>ArtWorlds | Exploring Global Arts &amp; Culture</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER / GLOBAL NAVIGATION ========== -->
+    <header class="site-header">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">Art<span>Worlds</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="visual-arts.html">Visual Arts</a></li>
+                    <li><a href="article.html">Articles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>Discover the World's Creative Heritage</h1>
+            <p>A free educational platform exploring global arts, culture, history,
+               and creative expression for students, educators, and lifelong learners.</p>
+            <a href="explore.html" class="btn btn-accent">Start Exploring</a>
+        </div>
+    </section>
+
+    <!-- ========== FEATURE CARDS ========== -->
+    <section class="section">
+        <div class="container">
+            <h2>Browse By Category</h2>
+            <p class="lead">Dive into the cultural traditions that have shaped humanity.</p>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <img src="images/visual-arts.jpg"
+                         alt="Classical painting on a gallery wall representing visual arts">
+                    <div class="feature-card-body">
+                        <h3>Visual Arts</h3>
+                        <p>From Renaissance frescos to modern installations &mdash; trace
+                           the evolution of painting, sculpture, and photography across cultures.</p>
+                        <a href="visual-arts.html" class="read-more">Explore &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <img src="images/music-dance.jpg"
+                         alt="Performers in traditional costume mid-dance on stage">
+                    <div class="feature-card-body">
+                        <h3>Music &amp; Dance</h3>
+                        <p>Journey through the rhythms, instruments, and choreography that
+                           have given voice to civilizations from every continent.</p>
+                        <a href="explore.html" class="read-more">Explore &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <img src="images/architecture.jpg"
+                         alt="Historic cathedral with intricate stone architecture">
+                    <div class="feature-card-body">
+                        <h3>Architecture</h3>
+                        <p>Examine the temples, cathedrals, and skylines that tell the story
+                           of human ingenuity across millennia.</p>
+                        <a href="explore.html" class="read-more">Explore &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LATEST ARTICLES (List #1: ordered list) ========== -->
+    <section class="section" style="background-color: #efe9dc;">
+        <div class="container">
+            <h2>Latest Articles</h2>
+            <p class="lead">Fresh perspectives added to the ArtWorlds library.</p>
+
+            <ol class="latest-list">
+                <li>
+                    <a href="article.html"><strong>The Light and Shadow of Impressionism</strong></a>
+                    <span class="meta">Visual Arts &middot; April 12, 2026</span>
+                </li>
+                <li>
+                    <a href="article.html"><strong>Gamelan: Indonesia's Orchestra of Bronze</strong></a>
+                    <span class="meta">Music &amp; Dance &middot; April 8, 2026</span>
+                </li>
+                <li>
+                    <a href="article.html"><strong>Gothic Cathedrals and the Language of Stone</strong></a>
+                    <span class="meta">Architecture &middot; April 1, 2026</span>
+                </li>
+                <li>
+                    <a href="article.html"><strong>West African Masks and Ancestral Memory</strong></a>
+                    <span class="meta">Visual Arts &middot; March 24, 2026</span>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ========== FEATURED VIDEO ========== -->
+    <section class="section">
+        <div class="container">
+            <h2>Featured Video</h2>
+            <p class="lead">A short introduction to how art tells the story of our world.</p>
+
+            <div class="media-block">
+                <h4>Why Art History Matters</h4>
+                <p>An overview of how studying cultural artifacts deepens our understanding
+                   of past and present societies.</p>
+                <video controls poster="images/hero.jpg" preload="metadata">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                    Your browser does not support the HTML5 video element.
+                    <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4">
+                        Download the video instead.
+                    </a>
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mailto:jvald123@fiu.edu?subject=ArtWorlds%20Inquiry">Email Us</a></li>
+            </ul>
+            <p>&copy; 2026 ArtWorlds &middot; An educational project by John Valdespino</p>
+            <p class="footer-copyright">Created for COP 3835 &middot; Florida International University</p>
+        </div>
+    </footer>
+
+</body>
+</html>

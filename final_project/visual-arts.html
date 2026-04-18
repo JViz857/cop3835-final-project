@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<!--
+    Name:        John Valdespino
+    Date:        04/17/2026
+    Course:      COP 3835 - Final Project
+    Description: Visual Arts section page for the ArtWorlds website. Includes
+                 a comparison table of major art movements (required table
+                 element) and an introduction to the visual arts category.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the major movements, artists, and characteristics of visual arts throughout history.">
+    <meta name="author" content="John Valdespino">
+    <title>Visual Arts | ArtWorlds</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="site-header">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">Art<span>Worlds</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="visual-arts.html" class="active">Visual Arts</a></li>
+                    <li><a href="article.html">Articles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== BREADCRUMBS ========== -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <span class="separator">&rsaquo;</span>
+            <a href="explore.html">Explore</a>
+            <span class="separator">&rsaquo;</span>
+            <span>Visual Arts</span>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE BANNER ========== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Visual Arts</h1>
+            <p>Painting, sculpture, photography, and beyond &mdash; the visible language of culture.</p>
+        </div>
+    </section>
+
+    <!-- ========== INTRO SECTION ========== -->
+    <section class="section">
+        <div class="container">
+            <h2>An Overview</h2>
+            <p>The visual arts comprise every medium in which artists work with sight and space
+               to communicate meaning &mdash; from the cave paintings of Lascaux to contemporary
+               digital installations. Each movement emerged from a particular cultural moment,
+               and understanding these movements gives us a framework for appreciating the works
+               they produced.</p>
+
+            <p>Below is a comparative overview of several major movements that have shaped the
+               western visual arts canon, along with links to more in-depth articles.</p>
+
+            <!-- ========== COMPARISON TABLE ========== -->
+            <table>
+                <caption>Major Art Movements at a Glance</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Movement</th>
+                        <th scope="col">Period</th>
+                        <th scope="col">Key Artists</th>
+                        <th scope="col">Characteristics</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Renaissance</th>
+                        <td>1400&ndash;1600</td>
+                        <td>da Vinci, Michelangelo, Raphael</td>
+                        <td>Humanism, perspective, classical ideals</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Baroque</th>
+                        <td>1600&ndash;1750</td>
+                        <td>Caravaggio, Rembrandt, Vermeer</td>
+                        <td>Dramatic light, movement, emotion</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Romanticism</th>
+                        <td>1780&ndash;1850</td>
+                        <td>Delacroix, Turner, Friedrich</td>
+                        <td>Nature, emotion, the sublime</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Impressionism</th>
+                        <td>1860&ndash;1890</td>
+                        <td>Monet, Renoir, Degas</td>
+                        <td>Visible brushstrokes, outdoor light, everyday scenes</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Cubism</th>
+                        <td>1907&ndash;1920s</td>
+                        <td>Picasso, Braque, Gris</td>
+                        <td>Fragmented forms, multiple perspectives</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Abstract Expressionism</th>
+                        <td>1940s&ndash;1960s</td>
+                        <td>Pollock, Rothko, de Kooning</td>
+                        <td>Gestural brushwork, emotional intensity, scale</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 style="margin-top: 2.5rem;">Featured Articles</h2>
+            <div class="article-grid">
+                <article class="article-card">
+                    <img src="images/impressionism.jpg"
+                         alt="Impressionist painting of a garden scene">
+                    <div class="article-card-body">
+                        <h4><a href="article.html">The Light and Shadow of Impressionism</a></h4>
+                        <div class="meta">Europe &middot; 19th Century</div>
+                        <p>How a handful of Parisian rebels rewrote the rules of painting.</p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <img src="images/mask.jpg"
+                         alt="Traditional carved wooden mask from West Africa">
+                    <div class="article-card-body">
+                        <h4><a href="article.html">West African Masks and Ancestral Memory</a></h4>
+                        <div class="meta">Africa &middot; Traditional</div>
+                        <p>The spiritual and aesthetic power of ceremonial masks.</p>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mailto:jvald123@fiu.edu?subject=ArtWorlds%20Inquiry">Email Us</a></li>
+            </ul>
+            <p>&copy; 2026 ArtWorlds &middot; An educational project by John Valdespino</p>
+            <p class="footer-copyright">Created for COP 3835 &middot; Florida International University</p>
+        </div>
+    </footer>
+
+</body>
+</html>

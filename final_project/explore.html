@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!--
+    Name:        John Valdespino
+    Date:        04/17/2026
+    Course:      COP 3835 - Final Project
+    Description: Explore page for the ArtWorlds website. Serves as the primary
+                 browsing gateway with sidebar filters (region, period, medium,
+                 movement) and a grid of article cards. Matches the Section
+                 Page Layout in the wireframe.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse ArtWorlds articles by region, time period, medium, and movement.">
+    <meta name="author" content="John Valdespino">
+    <title>Explore | ArtWorlds</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="site-header">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">Art<span>Worlds</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html" class="active">Explore</a></li>
+                    <li><a href="visual-arts.html">Visual Arts</a></li>
+                    <li><a href="article.html">Articles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== BREADCRUMBS ========== -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <span class="separator">&rsaquo;</span>
+            <span>Explore</span>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE BANNER ========== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Explore the Collection</h1>
+            <p>Browse our entire library of articles, artist profiles, and cultural features.</p>
+        </div>
+    </section>
+
+    <!-- ========== MAIN LAYOUT: SIDEBAR + GRID ========== -->
+    <section class="section">
+        <div class="container">
+
+            <div class="section-layout">
+
+                <!-- --- SIDEBAR FILTERS --- -->
+                <aside class="sidebar" aria-label="Filter articles">
+                    <h3>Filter By</h3>
+
+                    <div class="filter-group">
+                        <label for="filter-region">Region</label>
+                        <select id="filter-region" name="region">
+                            <option value="">All Regions</option>
+                            <option>Europe</option>
+                            <option>Asia &amp; Pacific</option>
+                            <option>Africa</option>
+                            <option>Americas</option>
+                            <option>Middle East</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filter-period">Time Period</label>
+                        <select id="filter-period" name="period">
+                            <option value="">All Periods</option>
+                            <option>Ancient (pre-500 CE)</option>
+                            <option>Medieval (500&ndash;1400)</option>
+                            <option>Renaissance (1400&ndash;1600)</option>
+                            <option>Modern (1800&ndash;1945)</option>
+                            <option>Contemporary (1945&ndash;present)</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filter-medium">Medium</label>
+                        <select id="filter-medium" name="medium">
+                            <option value="">All Media</option>
+                            <option>Painting</option>
+                            <option>Sculpture</option>
+                            <option>Architecture</option>
+                            <option>Music</option>
+                            <option>Dance</option>
+                            <option>Literature</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filter-movement">Movement</label>
+                        <select id="filter-movement" name="movement">
+                            <option value="">All Movements</option>
+                            <option>Impressionism</option>
+                            <option>Cubism</option>
+                            <option>Baroque</option>
+                            <option>Gothic</option>
+                            <option>Romanticism</option>
+                        </select>
+                    </div>
+
+                    <a href="#" class="btn" style="width: 100%; text-align: center;">Apply Filters</a>
+                </aside>
+
+                <!-- --- ARTICLE GRID --- -->
+                <div>
+                    <h2>All Articles</h2>
+                    <p class="lead">Showing 4 of 128 results.</p>
+
+                    <div class="article-grid">
+                        <article class="article-card">
+                            <img src="images/impressionism.jpg"
+                                 alt="Impressionist landscape painting with soft brushstrokes">
+                            <div class="article-card-body">
+                                <h4><a href="article.html">The Light and Shadow of Impressionism</a></h4>
+                                <div class="meta">Visual Arts &middot; Europe &middot; 19th Century</div>
+                                <p>How a group of rebel painters in 1870s Paris changed the way the world sees light.</p>
+                            </div>
+                        </article>
+
+                        <article class="article-card">
+                            <img src="images/gamelan.jpg"
+                                 alt="Traditional Indonesian gamelan orchestra instruments">
+                            <div class="article-card-body">
+                                <h4><a href="article.html">Gamelan: Indonesia's Orchestra of Bronze</a></h4>
+                                <div class="meta">Music &amp; Dance &middot; Asia &middot; Traditional</div>
+                                <p>Exploring the interlocking rhythms of one of Southeast Asia's most enduring traditions.</p>
+                            </div>
+                        </article>
+
+                        <article class="article-card">
+                            <img src="images/cathedral.jpg"
+                                 alt="Gothic cathedral interior showing pointed arches and stained glass">
+                            <div class="article-card-body">
+                                <h4><a href="article.html">Gothic Cathedrals and the Language of Stone</a></h4>
+                                <div class="meta">Architecture &middot; Europe &middot; Medieval</div>
+                                <p>Pointed arches, flying buttresses, and the medieval imagination rendered in limestone.</p>
+                            </div>
+                        </article>
+
+                        <article class="article-card">
+                            <img src="images/mask.jpg"
+                                 alt="Carved wooden West African ceremonial mask">
+                            <div class="article-card-body">
+                                <h4><a href="article.html">West African Masks and Ancestral Memory</a></h4>
+                                <div class="meta">Visual Arts &middot; Africa &middot; Traditional</div>
+                                <p>The spiritual and aesthetic power of masks across Yoruba, Dan, and Dogon traditions.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- --- PAGINATION --- -->
+                    <ul class="pagination">
+                        <li><a href="#">&lsaquo; Previous</a></li>
+                        <li><a href="#" class="active">1</a></li>
+                        <li><a href="#">2</a></li>
+                        <li><a href="#">3</a></li>
+                        <li><a href="#">4</a></li>
+                        <li><a href="#">5</a></li>
+                        <li><a href="#">Next &rsaquo;</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mailto:jvald123@fiu.edu?subject=ArtWorlds%20Inquiry">Email Us</a></li>
+            </ul>
+            <p>&copy; 2026 ArtWorlds &middot; An educational project by John Valdespino</p>
+            <p class="footer-copyright">Created for COP 3835 &middot; Florida International University</p>
+        </div>
+    </footer>
+
+</body>
+</html>

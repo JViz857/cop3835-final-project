@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<!--
+    Name:        John Valdespino
+    Date:        04/17/2026
+    Course:      COP 3835 - Final Project
+    Description: Article (content) page for the ArtWorlds website. Displays a
+                 full-length article on Impressionism with a featured image, an
+                 audio narration player (required audio element), a Quick Facts
+                 sidebar, and related article links.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Light and Shadow of Impressionism - an ArtWorlds feature article on 19th-century French painting.">
+    <meta name="author" content="John Valdespino">
+    <title>The Light and Shadow of Impressionism | ArtWorlds</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="site-header">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">Art<span>Worlds</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="visual-arts.html">Visual Arts</a></li>
+                    <li><a href="article.html" class="active">Articles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== BREADCRUMBS ========== -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <span class="separator">&rsaquo;</span>
+            <a href="visual-arts.html">Visual Arts</a>
+            <span class="separator">&rsaquo;</span>
+            <span>Impressionism</span>
+            <span class="separator">&rsaquo;</span>
+            <span>The Light and Shadow of Impressionism</span>
+        </div>
+    </nav>
+
+    <!-- ========== ARTICLE LAYOUT ========== -->
+    <section class="section">
+        <div class="container">
+
+            <div class="article-layout">
+
+                <!-- --- MAIN ARTICLE --- -->
+                <article class="article-main">
+                    <h1>The Light and Shadow of Impressionism</h1>
+                    <p class="article-meta">By Elena Marquez &middot; April 12, 2026 &middot; 8 min read</p>
+
+                    <img src="images/impressionism.jpg"
+                         alt="A soft-focus Impressionist landscape painting with visible brushstrokes"
+                         class="featured">
+
+                    <p>In April 1874, a group of thirty artists mounted an exhibition in the
+                       studios of a Parisian photographer named Nadar. They called themselves
+                       the Société Anonyme Coopérative des Artistes Peintres, Sculpteurs,
+                       Graveurs. The critics called them something else.</p>
+
+                    <p>A satirical review of the show, written by Louis Leroy for the magazine
+                       <em>Le Charivari</em>, mockingly labeled one of Claude Monet's paintings
+                       &mdash; <em>Impression, Sunrise</em> &mdash; as nothing more than a hasty
+                       impression. The name stuck. Within a decade, Impressionism had transformed
+                       from an insult into a movement that would fundamentally alter how painters
+                       approached their subjects.</p>
+
+                    <h3>Why They Painted Outside</h3>
+                    <p>The Impressionists were obsessed with light. They wanted to capture the way
+                       a wheat field shimmered at noon or how the surface of a river changed color
+                       as clouds passed overhead. The invention of portable tube paints in the
+                       1840s made it practical, for the first time, to carry a full palette outside
+                       the studio and work directly from observation.</p>
+
+                    <h3>A New Way of Seeing</h3>
+                    <p>What separated this movement from earlier landscape traditions was its
+                       willingness to abandon the polished, finished look of academic painting.
+                       Brushstrokes remained visible. Figures blurred. Shadows appeared in purples
+                       and greens rather than the expected blacks and grays. These choices were
+                       not sloppy &mdash; they were scientific, informed by new research into
+                       color theory and the physiology of vision.</p>
+
+                    <p>By the time the movement's formal exhibitions ended in 1886, its ideas
+                       had spread well beyond France. Today, we can hardly look at a landscape
+                       &mdash; in life or in art &mdash; without the Impressionists' fingerprints
+                       on our attention.</p>
+
+                    <!-- ========== AUDIO (required media element) ========== -->
+                    <div class="media-block">
+                        <h4>🎧 Listen to this article</h4>
+                        <p>A narrated audio version of the piece above, read by the author.
+                           (Drop your audio file into <code>audio/impressionism-narration.mp3</code>
+                           to enable playback locally.)</p>
+                        <audio controls preload="metadata">
+                            <source src="audio/impressionism-narration.mp3" type="audio/mpeg">
+                            <source src="audio/impressionism-narration.ogg" type="audio/ogg">
+                            Your browser does not support the HTML5 audio element.
+                        </audio>
+                    </div>
+
+                    <!-- --- SHARE BAR --- -->
+                    <div class="share-bar">
+                        Share: 
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Pinterest</a>
+                    </div>
+
+                    <p><a href="index.html">&larr; Back to Home</a></p>
+                </article>
+
+                <!-- --- SIDEBAR: QUICK FACTS + RELATED --- -->
+                <aside class="sidebar" aria-label="Article sidebar">
+
+                    <h3>Quick Facts</h3>
+                    <table style="box-shadow: none;">
+                        <tbody>
+                            <tr>
+                                <th scope="row">Movement</th>
+                                <td>Impressionism</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Period</th>
+                                <td>1860&ndash;1890</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Origin</th>
+                                <td>Paris, France</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Medium</th>
+                                <td>Oil on canvas</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">First Exhibit</th>
+                                <td>1874</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3 style="margin-top: 1.5rem;">Related Articles</h3>
+                    <ul class="goals-list">
+                        <li><a href="article.html">Post-Impressionism Emerges</a></li>
+                        <li><a href="article.html">Monet's Garden at Giverny</a></li>
+                        <li><a href="article.html">Women of Impressionism</a></li>
+                        <li><a href="visual-arts.html">All Visual Arts Articles</a></li>
+                    </ul>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mailto:jvald123@fiu.edu?subject=ArtWorlds%20Inquiry">Email Us</a></li>
+            </ul>
+            <p>&copy; 2026 ArtWorlds &middot; An educational project by John Valdespino</p>
+            <p class="footer-copyright">Created for COP 3835 &middot; Florida International University</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<!--
+    Name:        John Valdespino
+    Date:        04/17/2026
+    Course:      COP 3835 - Final Project
+    Description: Contact page for the ArtWorlds website. Includes a full HTML
+                 form (name, email, subject, reason radio buttons, message,
+                 newsletter checkbox) and a prominent mailto: link. Satisfies
+                 the form and mailto requirements of the final project rubric.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with ArtWorlds. Submit questions, feedback, or partnership inquiries.">
+    <meta name="author" content="John Valdespino">
+    <title>Contact Us | ArtWorlds</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="site-header">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">Art<span>Worlds</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="visual-arts.html">Visual Arts</a></li>
+                    <li><a href="article.html">Articles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== BREADCRUMBS ========== -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <span class="separator">&rsaquo;</span>
+            <span>Contact</span>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE BANNER ========== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Contact ArtWorlds</h1>
+            <p>Questions, feedback, or partnership ideas &mdash; we'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT DETAILS + FORM ========== -->
+    <section class="section">
+        <div class="container">
+
+            <!-- --- mailto + quick info --- -->
+            <p style="text-align: center; margin-bottom: 2rem;">
+                Prefer email? Reach us directly at
+                <a href="mailto:jvald123@fiu.edu?subject=ArtWorlds%20Inquiry&amp;body=Hi%20ArtWorlds%20team%2C%0D%0A%0D%0A">
+                    jvald123@fiu.edu
+                </a>.
+            </p>
+
+            <!-- --- CONTACT FORM --- -->
+            <div class="form-container">
+                <h2>Send Us a Message</h2>
+                <p class="lead">All fields marked with <span style="color: #b00;">*</span> are required.</p>
+
+                <form action="mailto:jvald123@fiu.edu" method="post" enctype="text/plain">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name <span style="color: #b00;">*</span></label>
+                        <input type="text" id="fullname" name="fullname"
+                               placeholder="Jane Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span style="color: #b00;">*</span></label>
+                        <input type="email" id="email" name="email"
+                               placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone (optional)</label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="(555) 123-4567">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject">
+                            <option value="general">General Question</option>
+                            <option value="feedback">Content Feedback</option>
+                            <option value="educator">Educator / Classroom Use</option>
+                            <option value="partnership">Partnership Inquiry</option>
+                            <option value="bug">Report a Problem</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>I am contacting as a...</label>
+                        <div class="form-inline">
+                            <label>
+                                <input type="radio" name="role" value="student" checked>
+                                Student
+                            </label>
+                            <label>
+                                <input type="radio" name="role" value="educator">
+                                Educator
+                            </label>
+                            <label>
+                                <input type="radio" name="role" value="enthusiast">
+                                Enthusiast
+                            </label>
+                            <label>
+                                <input type="radio" name="role" value="other">
+                                Other
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message <span style="color: #b00;">*</span></label>
+                        <textarea id="message" name="message"
+                                  placeholder="Tell us a little about what you're looking for..."
+                                  required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="newsletter" value="yes">
+                            Sign me up for the monthly ArtWorlds newsletter.
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit" class="btn">Send Message</button>
+                        <button type="reset" class="btn btn-accent" style="margin-left: 0.5rem;">
+                            Clear Form
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+            <p style="text-align: center; margin-top: 2rem;">
+                <a href="index.html">&larr; Back to Home</a>
+            </p>
+
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mailto:jvald123@fiu.edu?subject=ArtWorlds%20Inquiry">Email Us</a></li>
+            </ul>
+            <p>&copy; 2026 ArtWorlds &middot; An educational project by John Valdespino</p>
+            <p class="footer-copyright">Created for COP 3835 &middot; Florida International University</p>
+        </div>
+    </footer>
+
+</body>
+</html>
